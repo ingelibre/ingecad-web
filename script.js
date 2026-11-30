@@ -145,7 +145,7 @@
     var txt = document.createElement('div');
     var h = document.createElement('strong'); h.textContent = '¡Gracias por descargar IngeCAD!';
     var p = document.createElement('span');
-    p.textContent = 'Es libre y lo hace una persona. Si te ahorra horas, puedes apoyarlo.';
+    p.textContent = 'Es libre y crece con la ayuda de quienes lo usan, lo prueban y contribuyen. Si te ahorra horas, apóyanos a seguir manteniéndolo.';
     txt.appendChild(h); txt.appendChild(p);
     var a = document.createElement('a');
     a.className = 'btn btn-heart btn-sm'; a.href = '/apoyar'; a.textContent = 'Apoyar';
